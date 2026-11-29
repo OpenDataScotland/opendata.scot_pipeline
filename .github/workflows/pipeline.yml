@@ -26,6 +26,10 @@ jobs:
       
     steps:
     # Init repos
+    - name: Check out pipeline repo (for reporting scripts)
+      uses: actions/checkout@v4
+      with:
+        path: 'pipeline'
     - name: Check out OD bods toolset repo
       uses: actions/checkout@v3
       with: 
@@ -41,6 +45,7 @@ jobs:
 
     # Run pipeline
     - name: Build and run docker container
+      id: pipeline
       run: |
         docker build -t open_data_scotland_pipeline .
         docker run -t --name ods_pipeline open_data_scotland_pipeline
@@ -53,6 +58,23 @@ jobs:
         rm -r the_od_bods/data/*
         docker cp ods_pipeline:./usr/src/app/. .
 
+    # Summarise the run. Runs before committing so the jkan changes are still visible in the working tree
+    - name: Summarise run
+      if: ${{ always() }}
+      env:
+        REPORT_PATH: ${{ env.odbodsPath }}/data/run_report.json
+      run: |
+        # If the pipeline failed, the container contents weren't copied out, so fetch the report directly
+        if [ "${{ steps.pipeline.outcome }}" != "success" ] && [ ! -f "$REPORT_PATH" ]; then
+          REPORT_PATH="$RUNNER_TEMP/run_report.json"
+          docker cp ods_pipeline:/usr/src/app/the_od_bods/data/run_report.json "$REPORT_PATH" || echo "No run report found in container"
+        fi
+        python3 pipeline/.github/scripts/run_report.py summary \
+          --report "$REPORT_PATH" \
+          --jkan "${{ env.jkanPath }}" \
+          --pipeline-outcome "${{ steps.pipeline.outcome }}" \
+          --stats-out "$RUNNER_TEMP/run_stats.json"
+
     # Commit changes
     - name: Git config
       working-directory: ${{env.jkanPath}}
@@ -63,6 +85,7 @@ jobs:
       run: git status
       working-directory: ${{env.jkanPath}}
     - name: Commit and push JKAN
+      id: commit_jkan
       if: ${{ github.event.inputs.commitToRepos == 'true' || github.event.schedule == '0 12 * * FRI' }} 
       run: git add -A && git commit -m 'Dataset Sync' && git push origin gh-pages
       working-directory: ${{env.jkanPath}}
@@ -74,21 +97,22 @@ jobs:
       run: git add data && git commit -m "Dataset Sync" && git push origin main
       working-directory: ${{env.odbodsPath}}
 
-    # Tell the Slack channel!
+    # Tell the Slack channel! Runs even if an earlier step failed, so failures are reported too
     - name: Slack Notification
-      if: ${{ github.event.inputs.notifySlack == 'true' || github.event.schedule == '0 12 * * FRI' }} 
-      working-directory: ${{env.jkanPath}}
+      if: ${{ always() && (github.event.inputs.notifySlack == 'true' || github.event.schedule == '0 12 * * FRI') }}
       env:
         SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
-      run: | 
-        COMMIT=$(git rev-parse HEAD)
-        curl --location --request POST ''$SLACK_WEBHOOK'' \
-        --header 'Content-Type: application/json' \
-        --data-raw '{"text": "I just did a sync!\nCheck out the commit information here: https://github.com/OpenDataScotland/jkan/commit/'$COMMIT'",
-        "icon_url":"https://opendata.scot/img/ods_logo.png",
-        "username":"ODS bot"
-        }'
-        
+      run: |
+        COMMIT_URL=""
+        if [ "${{ steps.commit_jkan.outcome }}" = "success" ]; then
+          COMMIT_URL="https://github.com/OpenDataScotland/jkan/commit/$(git -C ${{ env.jkanPath }} rev-parse HEAD)"
+        fi
+        python3 pipeline/.github/scripts/run_report.py slack \
+          --stats "$RUNNER_TEMP/run_stats.json" \
+          --job-status "${{ job.status }}" \
+          --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+          --commit-url "$COMMIT_URL"
+
     # Debugging: artifact upload if the workflow fails at all or if we're not committing to the site (likely to debug)
     - uses: actions/upload-artifact@v4
       if: ${{ failure() || github.event.inputs.commitToRepos == 'false' }}
@@ -96,8 +120,9 @@ jobs:
         name: workspace
         path: ${{ github.workspace }}
         
-    # Log output
+    # Log output (the per-source summary is written by the 'Summarise run' step)
     - name: Log output
-      run: cat log.md >> $GITHUB_STEP_SUMMARY
+      if: ${{ always() }}
+      run: cat log.md >> $GITHUB_STEP_SUMMARY || true
       working-directory: ${{env.odbodsPath}}
 
