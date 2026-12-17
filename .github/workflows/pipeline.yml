@@ -20,7 +20,10 @@ on:
 jobs:
   Pull_datasets:
     runs-on: ubuntu-latest
-    env: 
+    permissions:
+      contents: write # Commit runtime stats to this repo
+      actions: read # Read this run's step timings
+    env:
       jkanPath: jkan
       odbodsPath: the_od_bods
       
@@ -112,6 +115,37 @@ jobs:
           --job-status "${{ job.status }}" \
           --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
           --commit-url "$COMMIT_URL"
+
+    # Record how long the run took and redraw the README chart. Committing every week also stops
+    # GitHub disabling this scheduled workflow after 60 days without repository activity
+    - name: Record runtime
+      if: ${{ always() && (github.event.inputs.commitToRepos == 'true' || github.event.schedule == '0 12 * * FRI') }}
+      working-directory: pipeline
+      env:
+        GITHUB_TOKEN: ${{ github.token }}
+      run: |
+        python3 .github/scripts/runtime_history.py record \
+          --repo "${{ github.repository }}" \
+          --run-id "${{ github.run_id }}" \
+          --event "${{ github.event_name }}" \
+          --conclusion "${{ job.status }}"
+        git add stats
+        if git diff --cached --quiet; then
+          echo "No runtime changes to commit"
+          exit 0
+        fi
+        if [ "${{ github.ref }}" != "refs/heads/main" ]; then
+          echo "Not committing runtime stats from ${{ github.ref }}"
+          git diff --cached --stat
+          exit 0
+        fi
+        # Set inline as the 'Git config' step is skipped if the pipeline failed
+        git -c user.name='github-actions[bot]' -c user.email='github-actions[bot]@users.noreply.github.com' \
+          commit -m "Record pipeline runtime"
+        # Someone may have pushed to main during the run
+        git -c user.name='github-actions[bot]' -c user.email='github-actions[bot]@users.noreply.github.com' \
+          pull --rebase origin main
+        git push origin HEAD:main
 
     # Debugging: artifact upload if the workflow fails at all or if we're not committing to the site (likely to debug)
     - uses: actions/upload-artifact@v4
