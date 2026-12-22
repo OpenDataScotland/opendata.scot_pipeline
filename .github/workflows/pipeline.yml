@@ -30,17 +30,17 @@ jobs:
     steps:
     # Init repos
     - name: Check out pipeline repo (for reporting scripts)
-      uses: actions/checkout@v4
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         path: 'pipeline'
     - name: Check out OD bods toolset repo
-      uses: actions/checkout@v3
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with: 
         repository: 'OpenDataScotland/the_od_bods'
         path: 'the_od_bods'
         token: ${{ secrets.REPO_COMMIT_TOKEN }}
     - name: Check out JKAN repo
-      uses: actions/checkout@v3
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with: 
         repository: 'OpenDataScotland/jkan'
         path: 'jkan'
@@ -148,7 +148,7 @@ jobs:
         git push origin HEAD:main
 
     # Debugging: artifact upload if the workflow fails at all or if we're not committing to the site (likely to debug)
-    - uses: actions/upload-artifact@v4
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       if: ${{ failure() || github.event.inputs.commitToRepos == 'false' }}
       with:
         name: workspace
