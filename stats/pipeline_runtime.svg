@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" role="img" aria-labelledby="title desc">
 <title id="title">Pipeline runtime per run</title>
-<desc id="desc">Latest run: 34m on 18 Dec 2026 · Median of last 10 successful runs: 36m. 53 runs from 13 Mar 2026 to 18 Dec 2026.</desc>
+<desc id="desc">Latest run: 45m on 25 Dec 2026 · Median of last 10 successful runs: 37m. 54 runs from 13 Mar 2026 to 25 Dec 2026.</desc>
 <text x="56" y="22" font-size="15" font-weight="600" fill="#8b949e">Pipeline runtime (minutes)</text>
-<text x="56" y="40" fill="#8b949e">Latest run: 34m on 18 Dec 2026 · Median of last 10 successful runs: 36m</text>
+<text x="56" y="40" fill="#8b949e">Latest run: 45m on 25 Dec 2026 · Median of last 10 successful runs: 37m</text>
 <circle cx="630" cy="18" r="4" fill="#2f81f7"/>
 <text x="639" y="22" fill="#8b949e">Succeeded</text>
 <path d="M706.0,14.0 L714.0,22.0 M706.0,22.0 L714.0,14.0" stroke="#e5534b" stroke-width="2"/>
@@ -17,77 +17,78 @@
 <text x="48" y="120.0" text-anchor="end" fill="#8b949e">45</text>
 <line x1="56" y1="56.0" x2="780" y2="56.0" stroke="#8b949e" stroke-opacity="0.25"/>
 <text x="48" y="60.0" text-anchor="end" fill="#8b949e">60</text>
-<line x1="103.7" y1="296" x2="103.7" y2="301" stroke="#8b949e"/>
-<text x="103.7" y="316" text-anchor="middle" fill="#8b949e">Apr 2026</text>
-<line x1="181.2" y1="296" x2="181.2" y2="301" stroke="#8b949e"/>
-<text x="181.2" y="316" text-anchor="middle" fill="#8b949e">May</text>
-<line x1="261.3" y1="296" x2="261.3" y2="301" stroke="#8b949e"/>
-<text x="261.3" y="316" text-anchor="middle" fill="#8b949e">Jun</text>
-<line x1="338.8" y1="296" x2="338.8" y2="301" stroke="#8b949e"/>
-<text x="338.8" y="316" text-anchor="middle" fill="#8b949e">Jul</text>
-<line x1="418.9" y1="296" x2="418.9" y2="301" stroke="#8b949e"/>
-<text x="418.9" y="316" text-anchor="middle" fill="#8b949e">Aug</text>
-<line x1="499.0" y1="296" x2="499.0" y2="301" stroke="#8b949e"/>
-<text x="499.0" y="316" text-anchor="middle" fill="#8b949e">Sep</text>
-<line x1="576.6" y1="296" x2="576.6" y2="301" stroke="#8b949e"/>
-<text x="576.6" y="316" text-anchor="middle" fill="#8b949e">Oct</text>
-<line x1="656.7" y1="296" x2="656.7" y2="301" stroke="#8b949e"/>
-<text x="656.7" y="316" text-anchor="middle" fill="#8b949e">Nov</text>
-<line x1="734.2" y1="296" x2="734.2" y2="301" stroke="#8b949e"/>
-<text x="734.2" y="316" text-anchor="middle" fill="#8b949e">Dec</text>
+<line x1="102.5" y1="296" x2="102.5" y2="301" stroke="#8b949e"/>
+<text x="102.5" y="316" text-anchor="middle" fill="#8b949e">Apr 2026</text>
+<line x1="178.1" y1="296" x2="178.1" y2="301" stroke="#8b949e"/>
+<text x="178.1" y="316" text-anchor="middle" fill="#8b949e">May</text>
+<line x1="256.3" y1="296" x2="256.3" y2="301" stroke="#8b949e"/>
+<text x="256.3" y="316" text-anchor="middle" fill="#8b949e">Jun</text>
+<line x1="331.9" y1="296" x2="331.9" y2="301" stroke="#8b949e"/>
+<text x="331.9" y="316" text-anchor="middle" fill="#8b949e">Jul</text>
+<line x1="410.0" y1="296" x2="410.0" y2="301" stroke="#8b949e"/>
+<text x="410.0" y="316" text-anchor="middle" fill="#8b949e">Aug</text>
+<line x1="488.2" y1="296" x2="488.2" y2="301" stroke="#8b949e"/>
+<text x="488.2" y="316" text-anchor="middle" fill="#8b949e">Sep</text>
+<line x1="563.8" y1="296" x2="563.8" y2="301" stroke="#8b949e"/>
+<text x="563.8" y="316" text-anchor="middle" fill="#8b949e">Oct</text>
+<line x1="641.9" y1="296" x2="641.9" y2="301" stroke="#8b949e"/>
+<text x="641.9" y="316" text-anchor="middle" fill="#8b949e">Nov</text>
+<line x1="717.6" y1="296" x2="717.6" y2="301" stroke="#8b949e"/>
+<text x="717.6" y="316" text-anchor="middle" fill="#8b949e">Dec</text>
 <line x1="56" y1="296" x2="780" y2="296" stroke="#8b949e" stroke-opacity="0.6"/>
-<polyline points="56.0,190.1 74.1,184.1 92.2,171.1 128.4,188.6 146.5,189.7 164.7,166.3 165.0,166.5 165.5,174.7 183.0,158.5 200.8,164.5 218.9,185.9 237.1,186.4 255.2,184.5 273.3,170.5 291.4,170.9 309.5,184.1 327.5,158.5 345.5,179.0 363.6,184.4 383.6,106.3 399.8,170.0 417.8,122.7 435.8,191.9 453.9,191.6 472.0,120.2 491.0,94.2 508.5,138.6 526.6,159.0 544.7,166.4 581.0,80.3 599.2,77.3 617.0,161.3 635.2,84.3 653.4,161.6 671.6,149.2 689.9,162.3 707.9,124.3 730.9,141.4 744.1,165.1 762.5,139.7 763.2,145.0 779.5,154.4 780.0,161.8" fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="56.0,190.1 73.6,184.1 91.3,171.1 126.6,188.6 144.3,189.7 162.0,166.3 162.3,166.5 162.8,174.7 179.9,158.5 197.2,164.5 214.9,185.9 232.6,186.4 250.4,184.5 267.9,170.5 285.6,170.9 303.3,184.1 320.8,158.5 338.4,179.0 356.1,184.4 375.6,106.3 391.4,170.0 409.0,122.7 426.5,191.9 444.2,191.6 461.8,120.2 480.4,94.2 497.4,138.6 515.0,159.0 532.7,166.4 568.1,80.3 585.8,77.3 603.3,161.3 621.0,84.3 638.8,161.6 656.5,149.2 674.3,162.3 691.9,124.3 714.4,141.4 727.3,165.1 745.1,139.7 745.9,145.0 761.7,154.4 762.3,161.8 780.0,115.8" fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round"/>
 <circle cx="56.0" cy="190.1" r="3.5" fill="#2f81f7"><title>13 Mar 2026: 26m (success, schedule)</title></circle>
-<circle cx="74.1" cy="184.1" r="3.5" fill="#2f81f7"><title>20 Mar 2026: 28m (success, schedule)</title></circle>
-<circle cx="92.2" cy="171.1" r="3.5" fill="#2f81f7"><title>27 Mar 2026: 31m (success, schedule)</title></circle>
-<g><title>4 Apr 2026: 1m (failure, schedule)</title><path d="M108.4,287.5 L116.4,295.5 M108.4,295.5 L116.4,287.5" stroke="#e5534b" stroke-width="2"/></g>
-<circle cx="128.4" cy="188.6" r="3.5" fill="#2f81f7"><title>10 Apr 2026: 27m (success, schedule)</title></circle>
-<circle cx="146.5" cy="189.7" r="3.5" fill="#2f81f7"><title>17 Apr 2026: 27m (success, schedule)</title></circle>
-<circle cx="164.7" cy="166.3" r="3.5" fill="#2f81f7"><title>24 Apr 2026: 32m (success, workflow_dispatch)</title></circle>
-<circle cx="165.0" cy="166.5" r="3.5" fill="#2f81f7"><title>24 Apr 2026: 32m (success, workflow_dispatch)</title></circle>
-<circle cx="165.5" cy="174.7" r="3.5" fill="#2f81f7"><title>24 Apr 2026: 30m (success, workflow_dispatch)</title></circle>
-<g><title>1 May 2026: 1h 00m (failure, schedule)</title><path d="M178.6,52.9 L186.6,60.9 M178.6,60.9 L186.6,52.9" stroke="#e5534b" stroke-width="2"/></g>
-<g><title>1 May 2026: 25m (failure, workflow_dispatch)</title><path d="M178.8,192.1 L186.8,200.1 M178.8,200.1 L186.8,192.1" stroke="#e5534b" stroke-width="2"/></g>
-<g><title>1 May 2026: 24m (failure, workflow_dispatch)</title><path d="M178.8,194.3 L186.8,202.3 M178.8,202.3 L186.8,194.3" stroke="#e5534b" stroke-width="2"/></g>
-<g><title>1 May 2026: 24m (failure, workflow_dispatch)</title><path d="M178.9,194.8 L186.9,202.8 M178.9,202.8 L186.9,194.8" stroke="#e5534b" stroke-width="2"/></g>
-<circle cx="183.0" cy="158.5" r="3.5" fill="#2f81f7"><title>1 May 2026: 34m (success, workflow_dispatch)</title></circle>
-<circle cx="200.8" cy="164.5" r="3.5" fill="#2f81f7"><title>8 May 2026: 33m (success, schedule)</title></circle>
-<circle cx="218.9" cy="185.9" r="3.5" fill="#2f81f7"><title>15 May 2026: 28m (success, schedule)</title></circle>
-<circle cx="237.1" cy="186.4" r="3.5" fill="#2f81f7"><title>22 May 2026: 27m (success, schedule)</title></circle>
-<circle cx="255.2" cy="184.5" r="3.5" fill="#2f81f7"><title>29 May 2026: 28m (success, schedule)</title></circle>
-<circle cx="273.3" cy="170.5" r="3.5" fill="#2f81f7"><title>5 Jun 2026: 31m (success, schedule)</title></circle>
-<circle cx="291.4" cy="170.9" r="3.5" fill="#2f81f7"><title>12 Jun 2026: 31m (success, schedule)</title></circle>
-<circle cx="309.5" cy="184.1" r="3.5" fill="#2f81f7"><title>19 Jun 2026: 28m (success, schedule)</title></circle>
-<circle cx="327.5" cy="158.5" r="3.5" fill="#2f81f7"><title>26 Jun 2026: 34m (success, schedule)</title></circle>
-<circle cx="345.5" cy="179.0" r="3.5" fill="#2f81f7"><title>3 Jul 2026: 29m (success, schedule)</title></circle>
-<circle cx="363.6" cy="184.4" r="3.5" fill="#2f81f7"><title>10 Jul 2026: 28m (success, schedule)</title></circle>
-<circle cx="383.6" cy="106.3" r="3.5" fill="#2f81f7"><title>18 Jul 2026: 47m (success, workflow_dispatch)</title></circle>
-<g><title>24 Jul 2026: 40m (failure, schedule)</title><path d="M395.7,133.8 L403.7,141.8 M395.7,141.8 L403.7,133.8" stroke="#e5534b" stroke-width="2"/></g>
-<circle cx="399.8" cy="170.0" r="3.5" fill="#2f81f7"><title>24 Jul 2026: 32m (success, workflow_dispatch)</title></circle>
-<circle cx="417.8" cy="122.7" r="3.5" fill="#2f81f7"><title>31 Jul 2026: 43m (success, schedule)</title></circle>
-<circle cx="435.8" cy="191.9" r="3.5" fill="#2f81f7"><title>7 Aug 2026: 26m (success, schedule)</title></circle>
-<circle cx="453.9" cy="191.6" r="3.5" fill="#2f81f7"><title>14 Aug 2026: 26m (success, schedule)</title></circle>
-<circle cx="472.0" cy="120.2" r="3.5" fill="#2f81f7"><title>21 Aug 2026: 44m (success, schedule)</title></circle>
-<circle cx="491.0" cy="94.2" r="3.5" fill="#2f81f7"><title>28 Aug 2026: 50m (success, schedule)</title></circle>
-<circle cx="508.5" cy="138.6" r="3.5" fill="#2f81f7"><title>4 Sep 2026: 39m (success, schedule)</title></circle>
-<circle cx="526.6" cy="159.0" r="3.5" fill="#2f81f7"><title>11 Sep 2026: 34m (success, schedule)</title></circle>
-<circle cx="544.7" cy="166.4" r="3.5" fill="#2f81f7"><title>18 Sep 2026: 32m (success, schedule)</title></circle>
-<g><title>28 Sep 2026: 15m (failure, schedule)</title><path d="M566.3,231.5 L574.3,239.5 M566.3,239.5 L574.3,231.5" stroke="#e5534b" stroke-width="2"/></g>
-<circle cx="581.0" cy="80.3" r="3.5" fill="#2f81f7"><title>2 Oct 2026: 54m (success, schedule)</title></circle>
-<circle cx="599.2" cy="77.3" r="3.5" fill="#2f81f7"><title>9 Oct 2026: 55m (success, schedule)</title></circle>
-<circle cx="617.0" cy="161.3" r="3.5" fill="#2f81f7"><title>16 Oct 2026: 34m (success, schedule)</title></circle>
-<circle cx="635.2" cy="84.3" r="3.5" fill="#2f81f7"><title>23 Oct 2026: 53m (success, schedule)</title></circle>
-<circle cx="653.4" cy="161.6" r="3.5" fill="#2f81f7"><title>30 Oct 2026: 34m (success, schedule)</title></circle>
-<circle cx="671.6" cy="149.2" r="3.5" fill="#2f81f7"><title>6 Nov 2026: 37m (success, schedule)</title></circle>
-<circle cx="689.9" cy="162.3" r="3.5" fill="#2f81f7"><title>13 Nov 2026: 33m (success, schedule)</title></circle>
-<circle cx="707.9" cy="124.3" r="3.5" fill="#2f81f7"><title>20 Nov 2026: 43m (success, schedule)</title></circle>
-<g><title>28 Nov 2026: 25m (failure, schedule)</title><path d="M723.7,190.1 L731.7,198.1 M723.7,198.1 L731.7,190.1" stroke="#e5534b" stroke-width="2"/></g>
-<g><title>28 Nov 2026: 25m (failure, workflow_dispatch)</title><path d="M724.3,190.7 L732.3,198.7 M724.3,198.7 L732.3,190.7" stroke="#e5534b" stroke-width="2"/></g>
-<g><title>29 Nov 2026: 37m (failure, workflow_dispatch)</title><path d="M726.7,145.7 L734.7,153.7 M726.7,153.7 L734.7,145.7" stroke="#e5534b" stroke-width="2"/></g>
-<circle cx="730.9" cy="141.4" r="3.5" fill="#2f81f7"><title>29 Nov 2026: 39m (success, workflow_dispatch)</title></circle>
-<circle cx="744.1" cy="165.1" r="3.5" fill="#2f81f7"><title>4 Dec 2026: 33m (success, schedule)</title></circle>
-<circle cx="762.5" cy="139.7" r="3.5" fill="#2f81f7"><title>11 Dec 2026: 39m (success, workflow_dispatch)</title></circle>
-<circle cx="763.2" cy="145.0" r="3.5" fill="#2f81f7"><title>12 Dec 2026: 38m (success, schedule)</title></circle>
-<circle cx="779.5" cy="154.4" r="3.5" fill="#2f81f7"><title>18 Dec 2026: 35m (success, workflow_dispatch)</title></circle>
-<circle cx="780.0" cy="161.8" r="3.5" fill="#2f81f7"><title>18 Dec 2026: 34m (success, schedule)</title></circle>
+<circle cx="73.6" cy="184.1" r="3.5" fill="#2f81f7"><title>20 Mar 2026: 28m (success, schedule)</title></circle>
+<circle cx="91.3" cy="171.1" r="3.5" fill="#2f81f7"><title>27 Mar 2026: 31m (success, schedule)</title></circle>
+<g><title>4 Apr 2026: 1m (failure, schedule)</title><path d="M107.1,287.5 L115.1,295.5 M107.1,295.5 L115.1,287.5" stroke="#e5534b" stroke-width="2"/></g>
+<circle cx="126.6" cy="188.6" r="3.5" fill="#2f81f7"><title>10 Apr 2026: 27m (success, schedule)</title></circle>
+<circle cx="144.3" cy="189.7" r="3.5" fill="#2f81f7"><title>17 Apr 2026: 27m (success, schedule)</title></circle>
+<circle cx="162.0" cy="166.3" r="3.5" fill="#2f81f7"><title>24 Apr 2026: 32m (success, workflow_dispatch)</title></circle>
+<circle cx="162.3" cy="166.5" r="3.5" fill="#2f81f7"><title>24 Apr 2026: 32m (success, workflow_dispatch)</title></circle>
+<circle cx="162.8" cy="174.7" r="3.5" fill="#2f81f7"><title>24 Apr 2026: 30m (success, workflow_dispatch)</title></circle>
+<g><title>1 May 2026: 1h 00m (failure, schedule)</title><path d="M175.5,52.9 L183.5,60.9 M175.5,60.9 L183.5,52.9" stroke="#e5534b" stroke-width="2"/></g>
+<g><title>1 May 2026: 25m (failure, workflow_dispatch)</title><path d="M175.7,192.1 L183.7,200.1 M175.7,200.1 L183.7,192.1" stroke="#e5534b" stroke-width="2"/></g>
+<g><title>1 May 2026: 24m (failure, workflow_dispatch)</title><path d="M175.7,194.3 L183.7,202.3 M175.7,202.3 L183.7,194.3" stroke="#e5534b" stroke-width="2"/></g>
+<g><title>1 May 2026: 24m (failure, workflow_dispatch)</title><path d="M175.8,194.8 L183.8,202.8 M175.8,202.8 L183.8,194.8" stroke="#e5534b" stroke-width="2"/></g>
+<circle cx="179.9" cy="158.5" r="3.5" fill="#2f81f7"><title>1 May 2026: 34m (success, workflow_dispatch)</title></circle>
+<circle cx="197.2" cy="164.5" r="3.5" fill="#2f81f7"><title>8 May 2026: 33m (success, schedule)</title></circle>
+<circle cx="214.9" cy="185.9" r="3.5" fill="#2f81f7"><title>15 May 2026: 28m (success, schedule)</title></circle>
+<circle cx="232.6" cy="186.4" r="3.5" fill="#2f81f7"><title>22 May 2026: 27m (success, schedule)</title></circle>
+<circle cx="250.4" cy="184.5" r="3.5" fill="#2f81f7"><title>29 May 2026: 28m (success, schedule)</title></circle>
+<circle cx="267.9" cy="170.5" r="3.5" fill="#2f81f7"><title>5 Jun 2026: 31m (success, schedule)</title></circle>
+<circle cx="285.6" cy="170.9" r="3.5" fill="#2f81f7"><title>12 Jun 2026: 31m (success, schedule)</title></circle>
+<circle cx="303.3" cy="184.1" r="3.5" fill="#2f81f7"><title>19 Jun 2026: 28m (success, schedule)</title></circle>
+<circle cx="320.8" cy="158.5" r="3.5" fill="#2f81f7"><title>26 Jun 2026: 34m (success, schedule)</title></circle>
+<circle cx="338.4" cy="179.0" r="3.5" fill="#2f81f7"><title>3 Jul 2026: 29m (success, schedule)</title></circle>
+<circle cx="356.1" cy="184.4" r="3.5" fill="#2f81f7"><title>10 Jul 2026: 28m (success, schedule)</title></circle>
+<circle cx="375.6" cy="106.3" r="3.5" fill="#2f81f7"><title>18 Jul 2026: 47m (success, workflow_dispatch)</title></circle>
+<g><title>24 Jul 2026: 40m (failure, schedule)</title><path d="M387.3,133.8 L395.3,141.8 M387.3,141.8 L395.3,133.8" stroke="#e5534b" stroke-width="2"/></g>
+<circle cx="391.4" cy="170.0" r="3.5" fill="#2f81f7"><title>24 Jul 2026: 32m (success, workflow_dispatch)</title></circle>
+<circle cx="409.0" cy="122.7" r="3.5" fill="#2f81f7"><title>31 Jul 2026: 43m (success, schedule)</title></circle>
+<circle cx="426.5" cy="191.9" r="3.5" fill="#2f81f7"><title>7 Aug 2026: 26m (success, schedule)</title></circle>
+<circle cx="444.2" cy="191.6" r="3.5" fill="#2f81f7"><title>14 Aug 2026: 26m (success, schedule)</title></circle>
+<circle cx="461.8" cy="120.2" r="3.5" fill="#2f81f7"><title>21 Aug 2026: 44m (success, schedule)</title></circle>
+<circle cx="480.4" cy="94.2" r="3.5" fill="#2f81f7"><title>28 Aug 2026: 50m (success, schedule)</title></circle>
+<circle cx="497.4" cy="138.6" r="3.5" fill="#2f81f7"><title>4 Sep 2026: 39m (success, schedule)</title></circle>
+<circle cx="515.0" cy="159.0" r="3.5" fill="#2f81f7"><title>11 Sep 2026: 34m (success, schedule)</title></circle>
+<circle cx="532.7" cy="166.4" r="3.5" fill="#2f81f7"><title>18 Sep 2026: 32m (success, schedule)</title></circle>
+<g><title>28 Sep 2026: 15m (failure, schedule)</title><path d="M553.7,231.5 L561.7,239.5 M553.7,239.5 L561.7,231.5" stroke="#e5534b" stroke-width="2"/></g>
+<circle cx="568.1" cy="80.3" r="3.5" fill="#2f81f7"><title>2 Oct 2026: 54m (success, schedule)</title></circle>
+<circle cx="585.8" cy="77.3" r="3.5" fill="#2f81f7"><title>9 Oct 2026: 55m (success, schedule)</title></circle>
+<circle cx="603.3" cy="161.3" r="3.5" fill="#2f81f7"><title>16 Oct 2026: 34m (success, schedule)</title></circle>
+<circle cx="621.0" cy="84.3" r="3.5" fill="#2f81f7"><title>23 Oct 2026: 53m (success, schedule)</title></circle>
+<circle cx="638.8" cy="161.6" r="3.5" fill="#2f81f7"><title>30 Oct 2026: 34m (success, schedule)</title></circle>
+<circle cx="656.5" cy="149.2" r="3.5" fill="#2f81f7"><title>6 Nov 2026: 37m (success, schedule)</title></circle>
+<circle cx="674.3" cy="162.3" r="3.5" fill="#2f81f7"><title>13 Nov 2026: 33m (success, schedule)</title></circle>
+<circle cx="691.9" cy="124.3" r="3.5" fill="#2f81f7"><title>20 Nov 2026: 43m (success, schedule)</title></circle>
+<g><title>28 Nov 2026: 25m (failure, schedule)</title><path d="M707.2,190.1 L715.2,198.1 M707.2,198.1 L715.2,190.1" stroke="#e5534b" stroke-width="2"/></g>
+<g><title>28 Nov 2026: 25m (failure, workflow_dispatch)</title><path d="M707.8,190.7 L715.8,198.7 M707.8,198.7 L715.8,190.7" stroke="#e5534b" stroke-width="2"/></g>
+<g><title>29 Nov 2026: 37m (failure, workflow_dispatch)</title><path d="M710.2,145.7 L718.2,153.7 M710.2,153.7 L718.2,145.7" stroke="#e5534b" stroke-width="2"/></g>
+<circle cx="714.4" cy="141.4" r="3.5" fill="#2f81f7"><title>29 Nov 2026: 39m (success, workflow_dispatch)</title></circle>
+<circle cx="727.3" cy="165.1" r="3.5" fill="#2f81f7"><title>4 Dec 2026: 33m (success, schedule)</title></circle>
+<circle cx="745.1" cy="139.7" r="3.5" fill="#2f81f7"><title>11 Dec 2026: 39m (success, workflow_dispatch)</title></circle>
+<circle cx="745.9" cy="145.0" r="3.5" fill="#2f81f7"><title>12 Dec 2026: 38m (success, schedule)</title></circle>
+<circle cx="761.7" cy="154.4" r="3.5" fill="#2f81f7"><title>18 Dec 2026: 35m (success, workflow_dispatch)</title></circle>
+<circle cx="762.3" cy="161.8" r="3.5" fill="#2f81f7"><title>18 Dec 2026: 34m (success, schedule)</title></circle>
+<circle cx="780.0" cy="115.8" r="3.5" fill="#2f81f7"><title>25 Dec 2026: 45m (success, schedule)</title></circle>
 </svg>
